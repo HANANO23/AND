@@ -6184,6 +6184,63 @@
         transition: none !important;
       }
     }
+
+    /* =========================================================
+       CENTERED v12 DEPLOY — MOBILE (<=640px) 4:5 EDITORIAL POSTER
+       (Desktop >640px 100% untouched)
+       ========================================================= */
+    @media (max-width: 640px) {
+      .editorial-poster-full {
+        aspect-ratio: 4 / 5 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+      }
+      .editorial-poster-full .editorial-poster-img {
+        width: 100% !important;
+        height: 100% !important;
+        aspect-ratio: 4 / 5 !important;
+        object-fit: cover !important;
+        object-position: center bottom !important;
+      }
+      .editorial-vertical-scrim {
+        background: radial-gradient(
+          ellipse 68% 48% at 24% 24%,
+          rgba(22, 26, 24, 0.36) 0%,
+          rgba(22, 26, 24, 0.14) 55%,
+          rgba(22, 26, 24, 0) 100%
+        ) !important;
+      }
+      .editorial-vertical-quote {
+        top: clamp(22px, 6%, 40px) !important;
+        left: clamp(20px, 7%, 36px) !important;
+        right: auto !important;
+        font-size: clamp(19px, 5.2vw, 24px) !important;
+      }
+      .editorial-vertical-quote .vq-col--1,
+      .editorial-vertical-quote .vq-col--2 {
+        font-size: inherit !important;
+      }
+      .editorial-sig-scrim {
+        background: radial-gradient(
+          ellipse 64% 34% at 88% 92%,
+          rgba(22, 26, 24, 0.44) 0%,
+          rgba(22, 26, 24, 0.16) 55%,
+          rgba(22, 26, 24, 0) 100%
+        ) !important;
+      }
+      .editorial-signature {
+        left: auto !important;
+        right: clamp(16px, 5%, 24px) !important;
+        bottom: clamp(16px, 4.5%, 26px) !important;
+        font-size: clamp(10px, 2.8vw, 11.5px) !important;
+      }
+      .editorial-signature .editorial-sig-name,
+      .editorial-signature .editorial-sig-model {
+        font-size: inherit !important;
+      }
+    }
   </style>
 </head>
 <body>
